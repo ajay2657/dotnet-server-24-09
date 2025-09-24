@@ -1,0 +1,275 @@
+
+/*navbar*/
+
+/*.navbar {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 16px 40px;
+    background: rgba(0, 0, 0, 0.7);
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}*/
+
+/* Logo on the left */
+/*.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #f0a500;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}*/
+
+/* Right-side container */
+/*.nav-right {
+    display: flex;
+    gap: 10px;
+}*/
+
+/* Navigation links */
+/*.nav-right a {
+        color: white;
+        text-decoration: none;
+        font-size: 16px;
+        font-weight: 500;
+        transition: color 0.3s ease;
+    }
+
+        .nav-right a:hover {
+            color: #f0a500;
+        }*/
+
+
+/*2nd*/
+
+/*.navbar {
+    display: flex;
+    justify-content: space-between;*/ /* logo left, links right */
+/*align-items: center;
+    padding: 16px 40px;
+    background: rgba(0, 0, 0, 0.7);
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}*/
+
+/* Logo on the far left */
+/*.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #f0a500;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}*/
+
+/* Right-side container for nav links */
+/*.nav-right {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 10px;*/ /* evenly spaced */
+/*margin-left: auto;*/ /* pushes to right */
+/*}*/
+
+/* Navigation links */
+/*.nav-right a {
+        color: white;
+        text-decoration: none;
+        font-size: 16px;
+        font-weight: 500;
+        padding: 5px 8px;
+        transition: color 0.3s ease, background 0.3s ease;
+        border-radius: 2px;
+    }
+
+        .nav-right a:hover {
+            color: #f0a500;
+            background: rgba(255, 255, 255, 0.1);
+        }*/
+
+/*3rd*/
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 40px;
+    background: rgba(0, 0, 0, 0.7);
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Logo on the left */
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: white;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Right-side container for nav links */
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 32px; /* Even spacing between links */
+    margin-right: 60px; /* Move links slightly left from the edge */
+}
+
+    /* Navigation links */
+    .nav-right a {
+        color: white;
+        text-decoration: none;
+        font-size: 16px;
+        font-weight: 500;
+        padding: 8px 14px;
+        border-radius: 4px;
+        transition: color 0.3s, background 0.3s;
+    }
+
+        .nav-right a:hover {
+            color: #f0a500;
+            background: rgba(255, 255, 255, 0.08);
+        }
+
+
+/*i am */
+.landing-container {
+    position: relative;
+    height: 100vh;
+    width: 100%;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    font-family: "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+    /* Blurred background image layer */
+    .landing-container::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        height: 100%;
+        width: 100%;
+        background-image: url('../assets/home.jpg');
+        background-size: cover;
+        background-position: center;
+        /*filter: blur(6px);*/ /*Adjust blur intensity */
+        z-index: 0;
+    }
+
+    /* Foreground content stays sharp */
+    .landing-container > * {
+        position: relative;
+        z-index: 1;
+    }
+
+/* Hero Section */
+.hero {
+    text-align: start;
+    margin: auto;
+    color: rgb(11, 5, 36);
+    background-color: rgb(73, 66, 66, 0.5); /* fully transparent */
+    padding: 40px 24px;
+    border-radius: 10px;
+    max-width: 700px;
+    margin-top: 120px; /* To avoid overlap with navbar */
+    /*    box-shadow: 0 8px 32px rgba(0,0,0,0.2);*/
+}
+
+    .hero h1 {
+        margin-left: 10px;
+        font-size: 50px;
+        margin-bottom: 10px;
+    }
+
+    /*    .hero h2 {
+        font-size: 28px;
+        margin-bottom: 15px;
+    }*/
+
+    .hero p {
+        margin-left: 10px;
+        font-size: 18px;
+        color: white;
+        margin-bottom: 30px;
+    }
+
+/* Buttons */
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.btn-primary {
+    padding: 12px 25px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background 0.3s, color 0.3s;
+    font-size: 16px;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    display: inline-block;
+}
+
+.btn-primary {
+    background: #000;
+    color: white;
+}
+
+    .btn-primary:hover {
+        background: #333;
+    }
+
+/*.btn-secondary {
+    background: #444;
+    color: white;
+}
+
+    .btn-secondary:hover {
+        background: #f0a500;
+        color: #222;
+    }*/
+
+/* Responsive Design */
+@media (max-width: 700px) {
+    .navbar {
+        flex-direction: column;
+        padding: 10px 20px;
+    }
+
+    .hero {
+        margin-top: 80px;
+        padding: 24px 8px;
+        max-width: 95vw;
+    }
+
+        .hero h1 {
+            font-size: 32px;
+        }
+    /*
+        .hero h2 {
+            font-size: 20px;
+        }*/
+
+    .buttons {
+        flex-direction: column;
+        gap: 12px;
+    }
+}

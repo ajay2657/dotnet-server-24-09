@@ -1,0 +1,33 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36429.23 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{54A90642-561A-4BB1-A94E-469ADEE60C69}") = "assettracker.client", "assettracker.client\assettracker.client.esproj", "{813099D5-DC2C-3E5E-EDBE-542593538296}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AssetTracker.Server", "AssetTracker.Server\AssetTracker.Server.csproj", "{C0991AC2-1FF1-4AE6-8042-C23E60197932}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{813099D5-DC2C-3E5E-EDBE-542593538296}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{813099D5-DC2C-3E5E-EDBE-542593538296}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{813099D5-DC2C-3E5E-EDBE-542593538296}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{813099D5-DC2C-3E5E-EDBE-542593538296}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{813099D5-DC2C-3E5E-EDBE-542593538296}.Release|Any CPU.Build.0 = Release|Any CPU
+		{813099D5-DC2C-3E5E-EDBE-542593538296}.Release|Any CPU.Deploy.0 = Release|Any CPU
+		{C0991AC2-1FF1-4AE6-8042-C23E60197932}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C0991AC2-1FF1-4AE6-8042-C23E60197932}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C0991AC2-1FF1-4AE6-8042-C23E60197932}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C0991AC2-1FF1-4AE6-8042-C23E60197932}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {ADE2F501-1EC7-4637-8AA9-1F92C9E0A17A}
+	EndGlobalSection
+EndGlobal
